@@ -7,7 +7,7 @@
 
 | Verified roles | With posted salary | Countries covered | Last sync (UTC) |
 | ---: | ---: | ---: | --- |
-| 157 | 1 | 2 | 2026-12-23 10:24 UTC |
+| 157 | 1 | 2 | 2026-12-23 12:01 UTC |
 
 **Sponsorship stated** = offered in the listing · **Registered employer** = government register match · **Statutory eligibility** = visa route may apply · **Remote** = off-site work, location rules may apply
 
@@ -110,7 +110,7 @@
 
 | Company | Role | Location | Salary | Visa / Mode | Age | Apply |
 | --- | --- | --- | --- | --- | --- | --- |
-| InfoTrack | Group FP&amp;A Senior Analyst | Sydney, Australia · AU | — | Registered employer | 6d | [Apply](https://ats.rippling.com/infotrack-careers/jobs/00668944-ba06-4652-a7b1-3f1246f3d385) · [ATS Fit](https://visaspaths.com/register?lang=en&utm_source=github&utm_medium=repo&utm_campaign=australia-nz-sponsored-tech-jobs-2027) |
+| InfoTrack | Group FP&amp;A Senior Analyst | Sydney, Australia · AU | — | Registered employer | 7d | [Apply](https://ats.rippling.com/infotrack-careers/jobs/00668944-ba06-4652-a7b1-3f1246f3d385) · [ATS Fit](https://visaspaths.com/register?lang=en&utm_source=github&utm_medium=repo&utm_campaign=australia-nz-sponsored-tech-jobs-2027) |
 | Microsoft | Data Scientist, Forward Deployed Engineering | Sydney, NSW, AU; Melbourne, VIC, AU; Brisbane, QLD, AU; Canberra, ACT, AU · AU | — | Registered employer · Onsite | 8d | [Apply](https://microsoft.eightfold.ai/careers/job/1970393557111378) · [ATS Fit](https://visaspaths.com/register?lang=en&utm_source=github&utm_medium=repo&utm_campaign=australia-nz-sponsored-tech-jobs-2027) |
 | Atlassian | Principal Incident Response Analyst | AU-Sydney · AU | — | Registered employer | 8d | [Apply](https://careers-australia-atlassian.icims.com/jobs/27081/principal-incident-response-analyst/job?in_iframe=1) · [ATS Fit](https://visaspaths.com/register?lang=en&utm_source=github&utm_medium=repo&utm_campaign=australia-nz-sponsored-tech-jobs-2027) |
 | Microsoft | Data Center Technician | Sydney, NSW, AU · AU | — | Registered employer · Onsite | 9d | [Apply](https://microsoft.eightfold.ai/careers/job/1970393557131532) · [ATS Fit](https://visaspaths.com/register?lang=en&utm_source=github&utm_medium=repo&utm_campaign=australia-nz-sponsored-tech-jobs-2027) |
