@@ -110,6 +110,17 @@
     "apply_url": "https://microsoft.eightfold.ai/careers/job/1970393557070111"
   },
   {
+    "company": "Microsoft",
+    "title": "Data Center Technician",
+    "location": "Sydney, NSW, AU",
+    "country": "AU",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "onsite",
+    "posted_at": "2026-12-14T05:14:11Z",
+    "apply_url": "https://microsoft.eightfold.ai/careers/job/1970393557131532"
+  },
+  {
     "company": "Optiver",
     "title": "Trading Operations Analyst",
     "location": "Sydney, Australia",
@@ -240,6 +251,17 @@
     "workplace_type": "remote",
     "posted_at": "2026-12-10T04:16:32Z",
     "apply_url": "https://jobs.ashbyhq.com/neara/60d79092-d72f-458b-9eff-73ab9b4adc85/application"
+  },
+  {
+    "company": "Airwallex",
+    "title": "Senior Analyst, Credit Risk Operations (Lending)",
+    "location": "AU - Melbourne; AU - Sydney",
+    "country": "AU",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "hybrid",
+    "posted_at": "2026-12-10T01:43:29Z",
+    "apply_url": "https://jobs.ashbyhq.com/airwallex/d93667c5-90c0-4d72-82d7-acdd2ac47a40/application"
   },
   {
     "company": "Dematic",
@@ -429,6 +451,17 @@
     "apply_url": "https://jobs.smartrecruiters.com/EndeavourGroupCareers/744000165851219"
   },
   {
+    "company": "endeavour group",
+    "title": "Procurement Analyst",
+    "location": "Richmond, VIC, au",
+    "country": "AU",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-12-07T00:00:00Z",
+    "apply_url": "https://jobs.smartrecruiters.com/EndeavourGroupCareers/744000165671649"
+  },
+  {
     "company": "Fonterra",
     "title": "Data Security Lead",
     "location": "location:Auckland",
@@ -570,6 +603,17 @@
     "workplace_type": "onsite",
     "posted_at": "2026-12-01T00:23:54Z",
     "apply_url": "https://jobs.ashbyhq.com/halter/816a3d75-bb2c-4ee9-977d-92b69f871fed/application"
+  },
+  {
+    "company": "AustralianSuper",
+    "title": "Application Engineer",
+    "location": "Melbourne, Australia",
+    "country": "AU",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-12-01T00:00:00Z",
+    "apply_url": "https://ejjl.fa.ap1.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1005629"
   },
   {
     "company": "Beak & Johnston",
@@ -715,6 +759,17 @@
     "apply_url": "https://fa-ewlx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1348"
   },
   {
+    "company": "Downer",
+    "title": "Contract Engineer - ICC Contract",
+    "location": "Invercargill, Southland, New Zealand",
+    "country": "NZ",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-11-28T00:00:00Z",
+    "apply_url": "https://fa-exfs-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CareersAtDowner/job/739283"
+  },
+  {
     "company": "Airtasker",
     "title": "Senior Data Analyst",
     "location": "Sydney (Hybrid)",
@@ -724,6 +779,17 @@
     "workplace_type": "unknown",
     "posted_at": "2026-11-27T04:02:05Z",
     "apply_url": "https://jobs.ashbyhq.com/airtasker/ff52b5aa-aec5-4574-8518-f5f999b83783/application"
+  },
+  {
+    "company": "Leidos",
+    "title": "Software Engineer",
+    "location": "Canberra, Australian Capital Territory, Australia",
+    "country": "AU",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-11-27T00:00:00Z",
+    "apply_url": "https://leidos.wd5.myworkdayjobs.com/external/job/Canberra-Australian-Capital-Territory-Australia/Software-Engineer---9-months_R-00187652"
   },
   {
     "company": "Viva Energy Australia",
@@ -880,6 +946,17 @@
     "apply_url": "https://careers.pageuppeople.com/720/cw/en/job/500451"
   },
   {
+    "company": "Turner & Townsend",
+    "title": "Senior Cost Manager - MEP - Data Centre",
+    "location": "Melbourne, Australia & New Zealand, au",
+    "country": "AU",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "onsite",
+    "posted_at": "2026-11-19T05:26:21Z",
+    "apply_url": "https://jobs.smartrecruiters.com/TurnerTownsend/744000162437221-senior-cost-manager-mep-data-centre?oga=true"
+  },
+  {
     "company": "Halter",
     "title": "Senior Data Scientist - Fleet Operations",
     "location": "Auckland",
@@ -889,6 +966,17 @@
     "workplace_type": "onsite",
     "posted_at": "2026-11-19T01:27:00Z",
     "apply_url": "https://jobs.ashbyhq.com/halter/7d3b0337-bec2-45c6-9fd9-b08de0300822/application"
+  },
+  {
+    "company": "Thiess",
+    "title": "ICT Services Engineer",
+    "location": "Australia - Gruyere, Australia; Australia - All, Australia; Australia - Perth, Australia",
+    "country": "AU",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-11-19T00:00:00Z",
+    "apply_url": "https://careers.pageuppeople.com/399/caw/en/job/933320"
   },
   {
     "company": "BVN Architecture",
@@ -902,6 +990,28 @@
     "apply_url": "https://bvn.breezy.hr/p/d3d6325a1a36-data-engineer"
   },
   {
+    "company": "TPG Telecom",
+    "title": "Senior Data Scientist (12 month FTC)",
+    "location": "NSW, Australia",
+    "country": "AU",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "hybrid",
+    "posted_at": "2026-11-18T00:00:00Z",
+    "apply_url": "https://fa-ewlx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1029"
+  },
+  {
+    "company": "Halter",
+    "title": "Manufacturing Data Scientist",
+    "location": "Auckland",
+    "country": "NZ",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "onsite",
+    "posted_at": "2026-11-17T01:57:05Z",
+    "apply_url": "https://jobs.ashbyhq.com/halter/85fe0183-1a60-455e-9e82-f459dd38f182/application"
+  },
+  {
     "company": "Advanced Navigation",
     "title": "Technical Enterprise Systems Engineer",
     "location": "Sydney, Australia",
@@ -911,6 +1021,17 @@
     "workplace_type": "unknown",
     "posted_at": "2026-11-17T00:00:42Z",
     "apply_url": "https://ats.rippling.com/advanced-navigation/jobs/78c005e1-a385-4309-a41d-14c0bcad9cbe"
+  },
+  {
+    "company": "PwC",
+    "title": "Digital & Data Transformation - Manager",
+    "location": "Wellington - NZL",
+    "country": "NZ",
+    "salary": null,
+    "visa_status": "stated_yes",
+    "workplace_type": "unknown",
+    "posted_at": "2026-11-17T00:00:00Z",
+    "apply_url": "https://pwc.wd3.myworkdayjobs.com/global_experienced_careers/job/Wellington---NZL/Digital---Data-Transformation---Manager_769090WD-1"
   },
   {
     "company": "Genetic Signatures",
@@ -977,6 +1098,17 @@
     "workplace_type": "unknown",
     "posted_at": "2026-11-13T00:00:00Z",
     "apply_url": "https://jobs.ecolab.com/global/en/job/R00306535"
+  },
+  {
+    "company": "Fulton Hogan",
+    "title": "Site Engineer",
+    "location": "Auckland",
+    "country": "NZ",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-11-12T00:00:00Z",
+    "apply_url": "https://fultonhogan.wd3.myworkdayjobs.com/Fultonhogan/job/Auckland/Site-Engineer_R27591-2"
   },
   {
     "company": "Tiaki Wai",
@@ -1098,5 +1230,500 @@
     "workplace_type": "unknown",
     "posted_at": "2026-10-22T03:50:18Z",
     "apply_url": "https://www.optiver.com/join-us/jobs/8907978002/?gh_jid=8907978002"
+  },
+  {
+    "company": "PwC (Nonpublic Postings)",
+    "title": "Digital & Data Transformation - Manager",
+    "location": "Wellington - NZL",
+    "country": "NZ",
+    "salary": null,
+    "visa_status": "stated_yes",
+    "workplace_type": "unknown",
+    "posted_at": "2026-10-21T00:00:00Z",
+    "apply_url": "https://pwc.wd3.myworkdayjobs.com/nonpublic_postings/job/Wellington---NZL/Digital---Data-Transformation---Manager_769090WD"
+  },
+  {
+    "company": "Chapman Tripp",
+    "title": "Financial Services Lawyer",
+    "location": "Wellington, WLG, New Zealand",
+    "country": "NZ",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-10-21T00:00:00Z",
+    "apply_url": "https://chapmantripp.bamboohr.com/careers/555"
+  },
+  {
+    "company": "PwC (Nonpublic Postings)",
+    "title": "Consulting - Finance and Operations Transformation - Senior Analyst",
+    "location": "Auckland - NZL",
+    "country": "NZ",
+    "salary": null,
+    "visa_status": "stated_yes",
+    "workplace_type": "unknown",
+    "posted_at": "2026-10-20T00:00:00Z",
+    "apply_url": "https://pwc.wd3.myworkdayjobs.com/nonpublic_postings/job/Auckland---NZL/Consulting---Finance-and-Operations-Transformation---Senior-Analyst_768845WD"
+  },
+  {
+    "company": "Crimson Education",
+    "title": "Full Stack Engineer, Web & Martech",
+    "location": "Auckland, New Zealand; Wellington, New Zealand; Christchurch, New Zealand",
+    "country": "NZ",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "remote",
+    "posted_at": "2026-10-19T03:43:29Z",
+    "apply_url": "https://jobs.crimsoneducation.org/jobs/8565771-full-stack-engineer-web-martech"
+  },
+  {
+    "company": "Viva Energy Australia",
+    "title": "Supply Chain Analyst",
+    "location": "Melbourne, VIC, au",
+    "country": "AU",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "onsite",
+    "posted_at": "2026-10-16T02:43:31Z",
+    "apply_url": "https://jobs.smartrecruiters.com/VivaEnergyAustralia/744000155901770-supply-chain-analyst?oga=true"
+  },
+  {
+    "company": "Linktree",
+    "title": "Senior Full Stack Engineer, Identity",
+    "location": "Melbourne, AUS",
+    "country": "AU",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "remote",
+    "posted_at": "2026-10-14T05:50:15Z",
+    "apply_url": "https://jobs.gem.com/linktree/am9icG9zdDrHNEU-xrM1hD3HlWR5_xbj"
+  },
+  {
+    "company": "RightShip",
+    "title": "Cloud Engineer",
+    "location": "Melbourne, Australia",
+    "country": "AU",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-09-22T08:11:37Z",
+    "apply_url": "https://job-boards.eu.greenhouse.io/rightship/jobs/4982049101"
+  },
+  {
+    "company": "RSM Australia",
+    "title": "Senior Analyst/Senior Associate - Financial Modelling (Corporate Finance)",
+    "location": "Sydney",
+    "country": "AU",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-09-18T00:00:00Z",
+    "apply_url": "https://rsmaus.wd105.myworkdayjobs.com/RSMCareers/job/Sydney/Senior-Analyst---Financial-Modelling--Corporate-Finance-_JR101370"
+  },
+  {
+    "company": "Honeywell",
+    "title": "Master Scheduler (Sr. PP&C Analyst)",
+    "location": "Sydney, New South Wales, Australia",
+    "country": "AU",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-09-17T00:00:00Z",
+    "apply_url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/157500"
+  },
+  {
+    "company": "Linktree",
+    "title": "Senior Full Stack Engineer",
+    "location": "Melbourne, AUS",
+    "country": "AU",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "remote",
+    "posted_at": "2026-09-14T03:58:09Z",
+    "apply_url": "https://jobs.gem.com/linktree/am9icG9zdDpfkEmllkWT7jqS82w_026A"
+  },
+  {
+    "company": "Optiver",
+    "title": "Support Engineer - APAC Risk, Treasury & Post-Trade",
+    "location": "Sydney, Australia",
+    "country": "AU",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-09-11T04:30:02Z",
+    "apply_url": "https://www.optiver.com/join-us/jobs/8798313002/?gh_jid=8798313002"
+  },
+  {
+    "company": "Optiver",
+    "title": "Linux Systems Engineer - Bare Metal & Kubernetes",
+    "location": "Sydney, Australia",
+    "country": "AU",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-09-08T08:03:23Z",
+    "apply_url": "https://www.optiver.com/join-us/jobs/8784918002/?gh_jid=8784918002"
+  },
+  {
+    "company": "AECOM",
+    "title": "Senior Water Infrastructure Engineer",
+    "location": "South Townsville, QLD, au",
+    "country": "AU",
+    "salary": null,
+    "visa_status": "stated_yes",
+    "workplace_type": "unknown",
+    "posted_at": "2026-08-26T00:00:00Z",
+    "apply_url": "https://jobs.smartrecruiters.com/aecom2/744000145658189"
+  },
+  {
+    "company": "Trade Me",
+    "title": "Principal Software Engineer",
+    "location": "Wellington, NZ",
+    "country": "NZ",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-08-10T00:00:00Z",
+    "apply_url": "https://trademe.csod.com/ux/ats/careersite/1/home/requisition/254?c=trademe"
+  },
+  {
+    "company": "Audinate",
+    "title": "Principal Engineer",
+    "location": "Sydney, New South Wales",
+    "country": "AU",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "hybrid",
+    "posted_at": "2026-08-04T07:04:40Z",
+    "apply_url": "https://jobs.lever.co/audinate/1570fde5-2187-4702-ab62-d2b0fcb67b3c/apply"
+  },
+  {
+    "company": "Vessev",
+    "title": "Senior Mechanical Design Engineer",
+    "location": "Mount Wellington, Auckland, NZ",
+    "country": "NZ",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-08-03T00:00:00Z",
+    "apply_url": "https://apply.workable.com/j/1D89945016"
+  },
+  {
+    "company": "Gallagher Group",
+    "title": "Senior Mechanical Engineer",
+    "location": "Hamilton, New Zealand",
+    "country": "NZ",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-07-21T01:16:31Z",
+    "apply_url": "https://careers.gallagher.com/jobs/8098433-senior-mechanical-engineer"
+  },
+  {
+    "company": "Tenzing",
+    "title": "Guidewire Business Analyst",
+    "location": "NZ and AUS, NZ (Hybrid)",
+    "country": "NZ",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-04-15T00:00:00Z",
+    "apply_url": "https://tenzingcompany.bamboohr.com/careers/169"
+  },
+  {
+    "company": "Termius",
+    "title": "Product Engineer (Rust) (Auckland, New Zealand)",
+    "location": "Auckland",
+    "country": "NZ",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "onsite",
+    "posted_at": "2026-04-14T10:45:25Z",
+    "apply_url": "https://jobs.lever.co/Termius/bc2c9a2c-1242-4a31-b97b-3bf70ad54848/apply"
+  },
+  {
+    "company": "Pact Group",
+    "title": "Mechatronics Engineer",
+    "location": "Auckland, Auckland, nz",
+    "country": "NZ",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "onsite",
+    "posted_at": "2026-03-02T23:26:37Z",
+    "apply_url": "https://jobs.smartrecruiters.com/PactGroup/744000112293094-mechatronics-engineer?oga=true"
+  },
+  {
+    "company": "Mathspace",
+    "title": "Senior UI Software Engineer (React)",
+    "location": "Sydney, NSW, AU | LB | AU | CY",
+    "country": "AU",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2025-01-22T00:00:00Z",
+    "apply_url": "https://apply.workable.com/j/1F6B1770E5"
+  },
+  {
+    "company": "Propellerhead",
+    "title": "Senior Software Engineer",
+    "location": "Auckland, NZ",
+    "country": "NZ",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "hybrid",
+    "posted_at": "2024-04-08T01:52:59Z",
+    "apply_url": "https://jobs.lever.co/propellerhead/d7437da0-daeb-47e8-9fd7-9a8b82b07f16/apply"
+  },
+  {
+    "company": "Sonder Australia",
+    "title": "Software Engineer - Java | DevOps | AWS",
+    "location": "Sydney, NSW, au",
+    "country": "AU",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "onsite",
+    "posted_at": "2019-04-10T05:16:18Z",
+    "apply_url": "https://jobs.smartrecruiters.com/SonderAustralia/743999686491740-software-engineer-java-devops-aws?oga=true"
+  },
+  {
+    "company": "Sonder Australia",
+    "title": "Frontend Engineer",
+    "location": "Sydney, NSW, au",
+    "country": "AU",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "onsite",
+    "posted_at": "2019-04-10T04:51:26Z",
+    "apply_url": "https://jobs.smartrecruiters.com/SonderAustralia/743999686491410-frontend-engineer?oga=true"
+  },
+  {
+    "company": "SiteMinder",
+    "title": "Bilingual Training and Implementation Analyst - Bahasa and English",
+    "location": "Sydney, NSW, au",
+    "country": "AU",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "onsite",
+    "posted_at": "2016-09-22T05:06:20Z",
+    "apply_url": "https://jobs.smartrecruiters.com/SiteMinder/98852259-bilingual-training-and-implementation-analyst-bahasa-and-english?oga=true"
+  },
+  {
+    "company": "Accolade Wines Australia Ltd",
+    "title": "People Systems & Data Analyst",
+    "location": "Sydney, NSW, Australia",
+    "country": "AU",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": null,
+    "apply_url": "https://careers.vinarchy.com/job/Sydney-People-Systems-&-Data-Analyst-NSW/1456671400/"
+  },
+  {
+    "company": "Babcock",
+    "title": "Finance Analyst",
+    "location": "Henderson, WA, AU, 6166",
+    "country": "AU",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": null,
+    "apply_url": "https://jobs.babcockinternational.com/Babcock/job/Henderson-Finance-Analyst-WA-6166/1450622833/"
+  },
+  {
+    "company": "Co-Operative Bulk Handling Limited",
+    "title": "Analyst - Security & Risk Architecture",
+    "location": "WA, Australia, Perth",
+    "country": "AU",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": null,
+    "apply_url": "https://careers.cbh.com.au/job/South-Perth-Analyst-Security-&-Risk-Architecture-WA-Perth/1371415566/"
+  },
+  {
+    "company": "Deloitte Services Pty Ltd",
+    "title": "Analyst | Financial Services Tax - FATCA and CRS",
+    "location": "Melbourne, VIC, AU",
+    "country": "AU",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": null,
+    "apply_url": "https://jobs.deloitte.com.au/job/Melbourne-Analyst-Financial-Services-Tax-FATCA-and-CRS-VIC/1369936566/"
+  },
+  {
+    "company": "Deloitte Services Pty Ltd",
+    "title": "Senior Analyst | External Audit - Financial Services | Sydney",
+    "location": "Sydney, NSW, AU",
+    "country": "AU",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": null,
+    "apply_url": "https://jobs.deloitte.com.au/job/Sydney-Senior-Analyst-External-Audit-Financial-Services-Sydney-NSW/1328046666/"
+  },
+  {
+    "company": "Deloitte Services Pty Ltd",
+    "title": "Senior Analyst | External Audit, Financial Services | Brisbane",
+    "location": "Brisbane, QLD, AU",
+    "country": "AU",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": null,
+    "apply_url": "https://jobs.deloitte.com.au/job/Brisbane-Senior-Analyst-External-Audit%2C-Financial-Services-Brisbane-QLD/1368728666/"
+  },
+  {
+    "company": "Environmental Protection Authority",
+    "title": "Senior Financial Accountant",
+    "location": "Wellington, NZ",
+    "country": "NZ",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": null,
+    "apply_url": "https://careers.epa.govt.nz/job/Wellington-Senior-Financial-Accountant/1371609966/"
+  },
+  {
+    "company": "Evolution Mining Limited",
+    "title": "Senior Electrical Engineer - Projects",
+    "location": "Cowal, NSW, AU",
+    "country": "AU",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": null,
+    "apply_url": "https://careers.evolutionmining.com.au/job/Cowal-Senior-Electrical-Engineer-Projects-NSW/1370623966/"
+  },
+  {
+    "company": "Evolution Mining Limited",
+    "title": "Senior Mechanical Engineer",
+    "location": "Cowal, NSW, AU",
+    "country": "AU",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": null,
+    "apply_url": "https://careers.evolutionmining.com.au/job/Cowal-Senior-Mechanical-Engineer-NSW/1367745766/"
+  },
+  {
+    "company": "Fisher & Paykel Healthcare Ltd",
+    "title": "Graduate Product Development Engineer - Mechanical",
+    "location": "East Tamaki, NZ, 2013",
+    "country": "NZ",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": null,
+    "apply_url": "https://careers.fphcare.com/job/East-Tamaki-Graduate-Product-Development-Engineer-Mechanical-2013/1371609266/"
+  },
+  {
+    "company": "Fisher & Paykel Healthcare Ltd",
+    "title": "ICT Business Analyst",
+    "location": "East Tamaki, NZ, 2013",
+    "country": "NZ",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": null,
+    "apply_url": "https://careers.fphcare.com/job/East-Tamaki-ICT-Business-Analyst-2013/1371674266/"
+  },
+  {
+    "company": "Fisher & Paykel Healthcare Ltd",
+    "title": "Senior Cyber Security Analyst",
+    "location": "East Tamaki, NZ, 2013",
+    "country": "NZ",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": null,
+    "apply_url": "https://careers.fphcare.com/job/East-Tamaki-Senior-Cyber-Security-Analyst-2013/1370523166/"
+  },
+  {
+    "company": "Foodstuffs South Island Limited",
+    "title": "Commercial Analyst",
+    "location": "Christchurch, Canterbury, NZ, 8052",
+    "country": "NZ",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": null,
+    "apply_url": "https://careers.foodstuffs-si.co.nz/job/Christchurch-Commercial-Analyst-Cant-8052/1371386366/"
+  },
+  {
+    "company": "Foodstuffs South Island Limited",
+    "title": "SAP Commercial Business Analyst",
+    "location": "Christchurch, Canterbury, NZ, 8051",
+    "country": "NZ",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": null,
+    "apply_url": "https://careers.foodstuffs-si.co.nz/job/Christchurch-SAP-Commercial-Business-Analyst-Cant-8051/1371666966/"
+  },
+  {
+    "company": "Medibank Private Limited",
+    "title": "Cloud Engineer",
+    "location": "DOCKLANDS, VIC, AU, 3008",
+    "country": "AU",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": null,
+    "apply_url": "https://jobs.medibank.com.au/job/DOCKLANDS-Cloud-Engineer-VIC-3008/1369262366/"
+  },
+  {
+    "company": "Medibank Private Limited",
+    "title": "Engineering Manager - Cloud Platform Engineering",
+    "location": "DOCKLANDS, VIC, AU, 3008",
+    "country": "AU",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": null,
+    "apply_url": "https://jobs.medibank.com.au/job/DOCKLANDS-Engineering-Manager-Cloud-Platform-Engineering-VIC-3008/1370918766/"
+  },
+  {
+    "company": "Medibank Private Limited",
+    "title": "Senior AI Platform Operations Engineer",
+    "location": "DOCKLANDS, VIC, AU, 3008",
+    "country": "AU",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": null,
+    "apply_url": "https://jobs.medibank.com.au/job/DOCKLANDS-Senior-AI-Platform-Operations-Engineer-VIC-3008/1368369966/"
+  },
+  {
+    "company": "Metro Trains Melbourne Pty Ltd",
+    "title": "Senior Track & Civil Design Engineer",
+    "location": "Melbourne, VIC, AU",
+    "country": "AU",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": null,
+    "apply_url": "https://jobs.metrotrains.com.au/job/Melbourne-Senior-Track-&-Civil-Design-Engineer-VIC/1356373066/"
+  },
+  {
+    "company": "Northern Star Resources Ltd",
+    "title": "Reliability Engineer - Mechanical",
+    "location": "Kalgoorlie-Boulder, WA, AU",
+    "country": "AU",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": null,
+    "apply_url": "https://careers.nsrltd.com/job/Kalgoorlie-Boulder-Reliability-Engineer-Mechanical-WA/1369407066/"
+  },
+  {
+    "company": "Northern Star Resources Ltd",
+    "title": "Senior Reliability Engineer - Mechanical",
+    "location": "Kalgoorlie-Boulder, WA, AU",
+    "country": "AU",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": null,
+    "apply_url": "https://careers.nsrltd.com/job/Kalgoorlie-Boulder-Senior-Reliability-Engineer-Mechanical-WA/1370104866/"
   }
 ]
