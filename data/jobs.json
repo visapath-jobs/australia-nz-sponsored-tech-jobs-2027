@@ -12,6 +12,17 @@
   },
   {
     "company": "Advanced Navigation",
+    "title": "Senior Photonics Engineer",
+    "location": "Sydney, Australia",
+    "country": "AU",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-12-24T00:06:08Z",
+    "apply_url": "https://ats.rippling.com/advanced-navigation/jobs/113c65bc-7888-4ac0-8adf-4cfb8e939fff"
+  },
+  {
+    "company": "Advanced Navigation",
     "title": "Senior Embedded Software Engineer",
     "location": "Balcatta, Australia",
     "country": "AU",
@@ -53,6 +64,17 @@
     "workplace_type": "unknown",
     "posted_at": "2026-12-15T00:00:00Z",
     "apply_url": "https://riotinto.wd3.myworkdayjobs.com/RioTinto_Careers/job/Gove/Senior-Engineer-Electrical_R72332"
+  },
+  {
+    "company": "RSM Australia",
+    "title": "Senior Consultant - Risk Advisory Services",
+    "location": "Perth",
+    "country": "AU",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-12-15T00:00:00Z",
+    "apply_url": "https://rsmaus.wd105.myworkdayjobs.com/RSMCareers/job/Perth/Senior-Consultant-1--Internal-Audit_JR101688-1"
   },
   {
     "company": "Rothera",
@@ -804,17 +826,6 @@
   },
   {
     "company": "PwC",
-    "title": "Management Consulting - Analyst/ Senior Analyst",
-    "location": "Wellington - NZL",
-    "country": "NZ",
-    "salary": null,
-    "visa_status": "stated_yes",
-    "workplace_type": "unknown",
-    "posted_at": "2026-11-26T00:00:00Z",
-    "apply_url": "https://pwc.wd3.myworkdayjobs.com/global_experienced_careers/job/Wellington---NZL/Management-Consulting---Analyst--Senior-Analyst_759468WD"
-  },
-  {
-    "company": "PwC",
     "title": "Projects and Change - Senior Analyst",
     "location": "Auckland - NZL",
     "country": "NZ",
@@ -1089,17 +1100,6 @@
     "apply_url": "https://jobs.ecolab.com/global/en/job/R00306535"
   },
   {
-    "company": "Fulton Hogan",
-    "title": "Site Engineer",
-    "location": "Auckland",
-    "country": "NZ",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-11-12T00:00:00Z",
-    "apply_url": "https://fultonhogan.wd3.myworkdayjobs.com/Fultonhogan/job/Auckland/Site-Engineer_R27591-2"
-  },
-  {
     "company": "Tiaki Wai",
     "title": "Principal Engineer Drinking Water Network",
     "location": "Lower Hutt, New Zealand",
@@ -1298,17 +1298,6 @@
     "apply_url": "https://job-boards.eu.greenhouse.io/rightship/jobs/4982049101"
   },
   {
-    "company": "RSM Australia",
-    "title": "Senior Analyst/Senior Associate - Financial Modelling (Corporate Finance)",
-    "location": "Sydney",
-    "country": "AU",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-09-18T00:00:00Z",
-    "apply_url": "https://rsmaus.wd105.myworkdayjobs.com/RSMCareers/job/Sydney/Senior-Analyst---Financial-Modelling--Corporate-Finance-_JR101370"
-  },
-  {
     "company": "Honeywell",
     "title": "Master Scheduler (Sr. PP&C Analyst)",
     "location": "Sydney, New South Wales, Australia",
@@ -1494,6 +1483,17 @@
     "workplace_type": "onsite",
     "posted_at": "2016-09-22T05:06:20Z",
     "apply_url": "https://jobs.smartrecruiters.com/SiteMinder/98852259-bilingual-training-and-implementation-analyst-bahasa-and-english?oga=true"
+  },
+  {
+    "company": "PwC",
+    "title": "Customer Transformation - HCD - Senior Analyst",
+    "location": "Auckland - NZL",
+    "country": "NZ",
+    "salary": null,
+    "visa_status": "stated_yes",
+    "workplace_type": "unknown",
+    "posted_at": null,
+    "apply_url": "https://pwc.wd3.myworkdayjobs.com/global_experienced_careers/job/Auckland---NZL/Customer-Transformation---HCD---Senior-Analyst_764498WD"
   },
   {
     "company": "Accolade Wines Australia Ltd",
