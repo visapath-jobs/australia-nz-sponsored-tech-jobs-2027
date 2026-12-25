@@ -1,17 +1,17 @@
 # Australia and New Zealand Sponsored Jobs 2027 · Tech, Engineering, Data and Finance
 
-![Live Roles](https://img.shields.io/badge/Live_Roles-157-16794b) ![Updated Every 6h](https://img.shields.io/badge/Updated-Every_6h-0969da) ![Verified Apply Links](https://img.shields.io/badge/Verified-Apply_Links-0969da) ![Zero Agencies](https://img.shields.io/badge/Zero-Agencies-475569)
+![Live Roles](https://img.shields.io/badge/Live_Roles-156-16794b) ![Updated Every 6h](https://img.shields.io/badge/Updated-Every_6h-0969da) ![Verified Apply Links](https://img.shields.io/badge/Verified-Apply_Links-0969da) ![Zero Agencies](https://img.shields.io/badge/Zero-Agencies-475569)
 
 > [!TIP]
 > Want 3 live matches for your exact CV in 10 seconds (no signup)? Email your CV or 2 sentences to **`jobs@hire.visaspaths.com`** — or run a full AI ATS check on [VisaPath](https://visaspaths.com/?utm_source=github&utm_medium=repo&utm_campaign=australia-nz-sponsored-tech-jobs-2027).
 
 | Verified roles | With posted salary | Countries covered | Last sync (UTC) |
 | ---: | ---: | ---: | --- |
-| 157 | 1 | 2 | 2026-12-25 12:01 UTC |
+| 156 | 1 | 2 | 2026-12-25 18:02 UTC |
 
 **Sponsorship stated** = offered in the listing · **Registered employer** = government register match · **Statutory eligibility** = visa route may apply · **Remote** = off-site work, location rules may apply
 
-[Software engineering (45)](#software-engineering) · [Engineering (39)](#engineering) · [AI and data (40)](#ai-and-data) · [Finance (33)](#finance) · [Jobs JSON](data/jobs.json) · [Methodology](#how-we-check-openings)
+[Software engineering (44)](#software-engineering) · [Engineering (39)](#engineering) · [AI and data (40)](#ai-and-data) · [Finance (33)](#finance) · [Jobs JSON](data/jobs.json) · [Methodology](#how-we-check-openings)
 
 ## Software engineering
 
@@ -34,7 +34,6 @@
 | Chapman Tripp | Full Stack Software Engineer | Auckland, AKL, New Zealand · NZ | — | Registered employer | 25d | [Apply](https://chapmantripp.bamboohr.com/careers/562) · [ATS Fit](https://visaspaths.com/register?lang=en&utm_source=github&utm_medium=repo&utm_campaign=australia-nz-sponsored-tech-jobs-2027) |
 | Leidos | Software Engineer | Canberra, Australian Capital Territory, Australia · AU | — | Registered employer | 28d | [Apply](https://leidos.wd5.myworkdayjobs.com/external/job/Canberra-Australian-Capital-Territory-Australia/Software-Engineer---9-months_R-00187652) · [ATS Fit](https://visaspaths.com/register?lang=en&utm_source=github&utm_medium=repo&utm_campaign=australia-nz-sponsored-tech-jobs-2027) |
 | Viva Energy Australia | Application Integration Engineer | Melbourne, VIC, au · AU | — | Registered employer · Onsite | 29d | [Apply](https://jobs.smartrecruiters.com/VivaEnergyAustralia/744000163803439-application-integration-engineer?oga=true) · [ATS Fit](https://visaspaths.com/register?lang=en&utm_source=github&utm_medium=repo&utm_campaign=australia-nz-sponsored-tech-jobs-2027) |
-| BigCommerce | Senior Software Engineer (Scala) | Australia - Remote · AU | — | Registered employer · Remote | 1mo | [Apply](https://bigcommerce.wd12.myworkdayjobs.com/commerce/job/Australia---Remote/Senior-Software-Engineer--Scala-_JR102904) · [ATS Fit](https://visaspaths.com/register?lang=en&utm_source=github&utm_medium=repo&utm_campaign=australia-nz-sponsored-tech-jobs-2027) |
 | The Boundary | Lead Unreal Engineer | Auckland · NZ | — | Registered employer | 1mo | [Apply](https://theboundary.teamtailor.com/jobs/8785130-lead-unreal-engineer) · [ATS Fit](https://visaspaths.com/register?lang=en&utm_source=github&utm_medium=repo&utm_campaign=australia-nz-sponsored-tech-jobs-2027) |
 | Audinate | Staff Embedded Software Engineer | Sydney, New South Wales · AU | — | Registered employer · Hybrid | 1mo | [Apply](https://jobs.lever.co/audinate/f8c9d810-f32e-496b-a3f4-6446503cb7e9/apply) · [ATS Fit](https://visaspaths.com/register?lang=en&utm_source=github&utm_medium=repo&utm_campaign=australia-nz-sponsored-tech-jobs-2027) |
 | Are Media | Cloud Operations Engineer | Sydney · AU | — | Registered employer | 1mo | [Apply](https://careers.pageuppeople.com/720/cw/en/job/500451) · [ATS Fit](https://visaspaths.com/register?lang=en&utm_source=github&utm_medium=repo&utm_campaign=australia-nz-sponsored-tech-jobs-2027) |
