@@ -22,17 +22,6 @@
     "apply_url": "https://ats.rippling.com/advanced-navigation/jobs/113c65bc-7888-4ac0-8adf-4cfb8e939fff"
   },
   {
-    "company": "Advanced Navigation",
-    "title": "Senior Embedded Software Engineer",
-    "location": "Balcatta, Australia",
-    "country": "AU",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-12-16T22:31:18Z",
-    "apply_url": "https://ats.rippling.com/advanced-navigation/jobs/08038d06-83f3-4b8f-997f-bc1a112e64e4"
-  },
-  {
     "company": "Microsoft",
     "title": "Data Scientist, Forward Deployed Engineering",
     "location": "Sydney, NSW, AU; Melbourne, VIC, AU; Brisbane, QLD, AU; Canberra, ACT, AU",
@@ -1068,6 +1057,17 @@
   },
   {
     "company": "Advanced Navigation",
+    "title": "Senior Embedded Software Engineer",
+    "location": "Sydney, Australia",
+    "country": "AU",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-11-13T03:09:35Z",
+    "apply_url": "https://ats.rippling.com/advanced-navigation/jobs/ebff6344-c34b-4111-83ae-a70dea59ebff"
+  },
+  {
+    "company": "Advanced Navigation",
     "title": "Forward Deployed Engineer",
     "location": "Sydney, Australia",
     "country": "AU",
@@ -1098,6 +1098,17 @@
     "workplace_type": "unknown",
     "posted_at": "2026-11-13T00:00:00Z",
     "apply_url": "https://jobs.ecolab.com/global/en/job/R00306535"
+  },
+  {
+    "company": "Fulton Hogan",
+    "title": "Site Engineer",
+    "location": "Auckland",
+    "country": "NZ",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-11-12T00:00:00Z",
+    "apply_url": "https://fultonhogan.wd3.myworkdayjobs.com/Fultonhogan/job/Auckland/Site-Engineer_R27591-2"
   },
   {
     "company": "Tiaki Wai",
