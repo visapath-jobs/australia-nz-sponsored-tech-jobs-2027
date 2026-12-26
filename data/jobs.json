@@ -33,17 +33,6 @@
     "apply_url": "https://www.adzuna.com.au/details/6020016907?utm_medium=api&utm_source=fdc573a8"
   },
   {
-    "company": "Advanced Navigation",
-    "title": "Senior Embedded Software Engineer",
-    "location": "Balcatta, Stirling Area",
-    "country": "AU",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-12-25T03:49:21Z",
-    "apply_url": "https://www.adzuna.com.au/details/6020014764?utm_medium=api&utm_source=fdc573a8"
-  },
-  {
     "company": "Airwallex",
     "title": "Staff Software Engineer, AI Tooling",
     "location": "AU - Melbourne; AU - Sydney",
@@ -550,6 +539,17 @@
     "apply_url": "https://careers.tyro.com/jobs/8899365-senior-software-engineer"
   },
   {
+    "company": "Assignar",
+    "title": "Forward Deployed Engineer (Brisbane)",
+    "location": "Brisbane, AU",
+    "country": "AU",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "remote",
+    "posted_at": "2026-12-16T22:31:39Z",
+    "apply_url": "https://assignar.breezy.hr/p/2d18cf6b86de-forward-deployed-engineer-brisbane"
+  },
+  {
     "company": "InfoTrack",
     "title": "Group FP&A Senior Analyst",
     "location": "Sydney, Australia",
@@ -572,17 +572,6 @@
     "apply_url": "https://microsoft.eightfold.ai/careers/job/1970393557107263"
   },
   {
-    "company": "Nasdaq",
-    "title": "Test Automation Engineer (SDET) - Python/Java",
-    "location": "Sydney",
-    "country": "AU",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-12-16T08:34:06Z",
-    "apply_url": "https://job-boards.greenhouse.io/nasdaq/jobs/4555799009"
-  },
-  {
     "company": "Gallagher Group",
     "title": "Compliance Engineer",
     "location": "Hamilton, New Zealand",
@@ -603,6 +592,17 @@
     "workplace_type": "unknown",
     "posted_at": "2026-12-16T00:00:00Z",
     "apply_url": "https://cochlear.wd3.myworkdayjobs.com/cochlear_careers/job/Sydney/Syniti-ADMM-Data-Quality---Migration-Support-Consultant_R-624718-1"
+  },
+  {
+    "company": "Culture Amp",
+    "title": "Senior Application Security Engineer",
+    "location": "Sydney",
+    "country": "AU",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-12-16T00:00:00Z",
+    "apply_url": "https://job-boards.greenhouse.io/cultureamp/jobs/8497200"
   },
   {
     "company": "Downer",
@@ -660,6 +660,17 @@
     "apply_url": "https://boltonclarke.wd105.myworkdayjobs.com/Careers/job/Eastern-Suburbs-Melbourne-VIC/Service-Desk-Analyst_JR003985-1"
   },
   {
+    "company": "Watercare Services Limited",
+    "title": "Senior Test Automation Engineer",
+    "location": "Newmarket",
+    "country": "NZ",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-12-15T00:00:00Z",
+    "apply_url": "https://watercare.wd105.myworkdayjobs.com/WEC/job/Newmarket/Senior-Test-Automation-Engineer_JR100842"
+  },
+  {
     "company": "Atlassian",
     "title": "Senior Software Engineer",
     "location": "AU-Sydney | AU-Melbourne | AU-Brisbane",
@@ -713,6 +724,17 @@
     "workplace_type": "unknown",
     "posted_at": "2026-12-14T00:00:00Z",
     "apply_url": "https://rsmaus.wd105.myworkdayjobs.com/RSMCareers/job/Brisbane/Senior-Analyst---Corporate-Tax_JR101710"
+  },
+  {
+    "company": "Gallagher Group",
+    "title": "Maintenance Engineer - Pukekohe",
+    "location": "Pukekohe, New Zealand",
+    "country": "NZ",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-12-13T23:58:39Z",
+    "apply_url": "https://careers.gallagher.com/jobs/8878044-maintenance-engineer-pukekohe"
   },
   {
     "company": "Team Global Express",
@@ -1197,6 +1219,17 @@
     "workplace_type": "onsite",
     "posted_at": "2026-11-17T01:57:05Z",
     "apply_url": "https://jobs.ashbyhq.com/halter/85fe0183-1a60-455e-9e82-f459dd38f182/application"
+  },
+  {
+    "company": "Advanced Navigation",
+    "title": "Senior Embedded Software Engineer",
+    "location": "Sydney, Australia",
+    "country": "AU",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-11-13T03:09:35Z",
+    "apply_url": "https://ats.rippling.com/advanced-navigation/jobs/ebff6344-c34b-4111-83ae-a70dea59ebff"
   },
   {
     "company": "3P Learning",
