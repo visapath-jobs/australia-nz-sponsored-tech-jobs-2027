@@ -33,17 +33,6 @@
     "apply_url": "https://www.adzuna.com.au/details/6020016907?utm_medium=api&utm_source=fdc573a8"
   },
   {
-    "company": "Advanced Navigation",
-    "title": "Senior Embedded Software Engineer",
-    "location": "Balcatta, Stirling Area",
-    "country": "AU",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-12-25T03:49:21Z",
-    "apply_url": "https://www.adzuna.com.au/details/6020014764?utm_medium=api&utm_source=fdc573a8"
-  },
-  {
     "company": "Airwallex",
     "title": "Staff Software Engineer, AI Tooling",
     "location": "AU - Melbourne; AU - Sydney",
@@ -506,6 +495,17 @@
     "apply_url": "https://careers.siemens-healthineers.com/global/en/job/P-102169"
   },
   {
+    "company": "Air New Zealand",
+    "title": "Airworthiness Engineer – Avionics Systems (Widebody)",
+    "location": "Auckland, Auckland, nz",
+    "country": "NZ",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-12-17T00:00:00Z",
+    "apply_url": "https://jobs.smartrecruiters.com/airnewzealand/6000000001657171"
+  },
+  {
     "company": "Honeywell",
     "title": "Advanced Field Service Engineer",
     "location": "Perth, Western Australia, Australia",
@@ -537,6 +537,28 @@
     "workplace_type": "unknown",
     "posted_at": "2026-12-16T23:24:55Z",
     "apply_url": "https://careers.tyro.com/jobs/8899365-senior-software-engineer"
+  },
+  {
+    "company": "Assignar",
+    "title": "Forward Deployed Engineer (Brisbane)",
+    "location": "Brisbane, AU",
+    "country": "AU",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "remote",
+    "posted_at": "2026-12-16T22:31:39Z",
+    "apply_url": "https://assignar.breezy.hr/p/2d18cf6b86de-forward-deployed-engineer-brisbane"
+  },
+  {
+    "company": "Advanced Navigation",
+    "title": "Senior Embedded Software Engineer",
+    "location": "Balcatta, Australia",
+    "country": "AU",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-12-16T22:31:18Z",
+    "apply_url": "https://ats.rippling.com/advanced-navigation/jobs/08038d06-83f3-4b8f-997f-bc1a112e64e4"
   },
   {
     "company": "InfoTrack",
