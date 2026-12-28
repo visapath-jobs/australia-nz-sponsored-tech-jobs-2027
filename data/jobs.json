@@ -539,15 +539,15 @@
     "apply_url": "https://careers.tyro.com/jobs/8899365-senior-software-engineer"
   },
   {
-    "company": "Assignar",
-    "title": "Forward Deployed Engineer (Brisbane)",
-    "location": "Brisbane, AU",
+    "company": "InfoTrack",
+    "title": "Group FP&A Senior Analyst",
+    "location": "Sydney, Australia",
     "country": "AU",
     "salary": null,
     "visa_status": "registry_employer",
-    "workplace_type": "remote",
-    "posted_at": "2026-12-16T22:31:39Z",
-    "apply_url": "https://assignar.breezy.hr/p/2d18cf6b86de-forward-deployed-engineer-brisbane"
+    "workplace_type": "unknown",
+    "posted_at": "2026-12-16T10:40:09Z",
+    "apply_url": "https://ats.rippling.com/infotrack-careers/jobs/00668944-ba06-4652-a7b1-3f1246f3d385"
   },
   {
     "company": "Microsoft",
@@ -1296,6 +1296,17 @@
     "workplace_type": "hybrid",
     "posted_at": "2026-10-28T20:22:44Z",
     "apply_url": "https://jobs.lever.co/propellerhead/29e51db1-aa20-4711-bf0b-d5067c0e5692/apply"
+  },
+  {
+    "company": "TPG Telecom",
+    "title": "Senior Finance BI Analyst",
+    "location": "Barangaroo, NSW, Australia",
+    "country": "AU",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "hybrid",
+    "posted_at": "2026-10-28T00:00:00Z",
+    "apply_url": "https://fa-ewlx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1273"
   },
   {
     "company": "Optiver",
