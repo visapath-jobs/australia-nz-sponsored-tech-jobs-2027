@@ -33,6 +33,17 @@
     "apply_url": "https://www.adzuna.com.au/details/6020016907?utm_medium=api&utm_source=fdc573a8"
   },
   {
+    "company": "Advanced Navigation",
+    "title": "Senior Embedded Software Engineer",
+    "location": "Balcatta, Stirling Area",
+    "country": "AU",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-12-25T03:49:21Z",
+    "apply_url": "https://www.adzuna.com.au/details/6020014764?utm_medium=api&utm_source=fdc573a8"
+  },
+  {
     "company": "Airwallex",
     "title": "Staff Software Engineer, AI Tooling",
     "location": "AU - Melbourne; AU - Sydney",
@@ -528,26 +539,15 @@
     "apply_url": "https://careers.tyro.com/jobs/8899365-senior-software-engineer"
   },
   {
-    "company": "Assignar",
-    "title": "Forward Deployed Engineer (Brisbane)",
-    "location": "Brisbane, AU",
-    "country": "AU",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "remote",
-    "posted_at": "2026-12-16T22:31:39Z",
-    "apply_url": "https://assignar.breezy.hr/p/2d18cf6b86de-forward-deployed-engineer-brisbane"
-  },
-  {
-    "company": "Advanced Navigation",
-    "title": "Senior Embedded Software Engineer",
-    "location": "Balcatta, Australia",
+    "company": "InfoTrack",
+    "title": "Group FP&A Senior Analyst",
+    "location": "Sydney, Australia",
     "country": "AU",
     "salary": null,
     "visa_status": "registry_employer",
     "workplace_type": "unknown",
-    "posted_at": "2026-12-16T22:31:18Z",
-    "apply_url": "https://ats.rippling.com/advanced-navigation/jobs/08038d06-83f3-4b8f-997f-bc1a112e64e4"
+    "posted_at": "2026-12-16T10:40:09Z",
+    "apply_url": "https://ats.rippling.com/infotrack-careers/jobs/00668944-ba06-4652-a7b1-3f1246f3d385"
   },
   {
     "company": "Microsoft",
@@ -559,6 +559,17 @@
     "workplace_type": "onsite",
     "posted_at": "2026-12-16T09:08:13Z",
     "apply_url": "https://microsoft.eightfold.ai/careers/job/1970393557107263"
+  },
+  {
+    "company": "Nasdaq",
+    "title": "Test Automation Engineer (SDET) - Python/Java",
+    "location": "Sydney",
+    "country": "AU",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-12-16T08:34:06Z",
+    "apply_url": "https://job-boards.greenhouse.io/nasdaq/jobs/4555799009"
   },
   {
     "company": "Gallagher Group",
@@ -649,17 +660,6 @@
     "apply_url": "https://boltonclarke.wd105.myworkdayjobs.com/Careers/job/Eastern-Suburbs-Melbourne-VIC/Service-Desk-Analyst_JR003985-1"
   },
   {
-    "company": "Watercare Services Limited",
-    "title": "Senior Test Automation Engineer",
-    "location": "Newmarket",
-    "country": "NZ",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-12-15T00:00:00Z",
-    "apply_url": "https://watercare.wd105.myworkdayjobs.com/WEC/job/Newmarket/Senior-Test-Automation-Engineer_JR100842"
-  },
-  {
     "company": "Atlassian",
     "title": "Senior Software Engineer",
     "location": "AU-Sydney | AU-Melbourne | AU-Brisbane",
@@ -713,17 +713,6 @@
     "workplace_type": "unknown",
     "posted_at": "2026-12-14T00:00:00Z",
     "apply_url": "https://rsmaus.wd105.myworkdayjobs.com/RSMCareers/job/Brisbane/Senior-Analyst---Corporate-Tax_JR101710"
-  },
-  {
-    "company": "Gallagher Group",
-    "title": "Maintenance Engineer - Pukekohe",
-    "location": "Pukekohe, New Zealand",
-    "country": "NZ",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-12-13T23:58:39Z",
-    "apply_url": "https://careers.gallagher.com/jobs/8878044-maintenance-engineer-pukekohe"
   },
   {
     "company": "Team Global Express",
@@ -1307,6 +1296,17 @@
     "workplace_type": "hybrid",
     "posted_at": "2026-10-28T20:22:44Z",
     "apply_url": "https://jobs.lever.co/propellerhead/29e51db1-aa20-4711-bf0b-d5067c0e5692/apply"
+  },
+  {
+    "company": "TPG Telecom",
+    "title": "Senior Finance BI Analyst",
+    "location": "Barangaroo, NSW, Australia",
+    "country": "AU",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "hybrid",
+    "posted_at": "2026-10-28T00:00:00Z",
+    "apply_url": "https://fa-ewlx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1273"
   },
   {
     "company": "Optiver",
