@@ -22,28 +22,6 @@
     "apply_url": "https://jobs.ashbyhq.com/airwallex/63aeda84-dcf8-4ad0-be04-2771c269ca35/application"
   },
   {
-    "company": "Microsoft",
-    "title": "Customer Experience Engineer 2 - AI Specialist",
-    "location": "Melbourne, Melbourne Region",
-    "country": "AU",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-12-25T03:52:07Z",
-    "apply_url": "https://www.adzuna.com.au/details/6020016907?utm_medium=api&utm_source=fdc573a8"
-  },
-  {
-    "company": "Advanced Navigation",
-    "title": "Senior Embedded Software Engineer",
-    "location": "Balcatta, Stirling Area",
-    "country": "AU",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-12-25T03:49:21Z",
-    "apply_url": "https://www.adzuna.com.au/details/6020014764?utm_medium=api&utm_source=fdc573a8"
-  },
-  {
     "company": "Airwallex",
     "title": "Staff Software Engineer, AI Tooling",
     "location": "AU - Melbourne; AU - Sydney",
@@ -308,15 +286,15 @@
     "apply_url": "https://jobs.dayforcehcm.com/en-AU/bmsa/BMSACareers/jobs/2932/apply"
   },
   {
-    "company": "Kasada",
-    "title": "Senior Software Engineer",
-    "location": "Australia",
+    "company": "Microsoft",
+    "title": "Customer Experience Engineer 2 - AI Specialist",
+    "location": "Melbourne, VIC, AU; Sydney, NSW, AU; Brisbane, QLD, AU",
     "country": "AU",
     "salary": null,
     "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-12-20T10:16:11Z",
-    "apply_url": "https://www.adzuna.com.au/details/6011696775?utm_medium=api&utm_source=fdc573a8"
+    "workplace_type": "onsite",
+    "posted_at": "2026-12-20T16:00:00Z",
+    "apply_url": "https://microsoft.eightfold.ai/careers/job/1970393557132014"
   },
   {
     "company": "Computershare",
@@ -341,17 +319,6 @@
     "apply_url": "https://kiwibankpeople.csod.com/ux/ats/careersite/1/home/requisition/4738?c=kiwibankpeople"
   },
   {
-    "company": "Atlassian",
-    "title": "Senior Software Engineer- Data Platform",
-    "location": "Sydney CBD, Sydney",
-    "country": "AU",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-12-18T15:11:52Z",
-    "apply_url": "https://www.adzuna.com.au/details/6009117765?utm_medium=api&utm_source=fdc573a8"
-  },
-  {
     "company": "BVN Architecture",
     "title": "Data Engineer",
     "location": "Sydney / Brisbane, AU",
@@ -372,6 +339,17 @@
     "workplace_type": "onsite",
     "posted_at": "2026-12-18T03:06:26Z",
     "apply_url": "https://jobs.smartrecruiters.com/AsureQuality/6000000001661111-seed-analyst-casual?oga=true"
+  },
+  {
+    "company": "Kasada",
+    "title": "Senior Software Engineer",
+    "location": "Sydney, New South Wales, Australia; Melbourne",
+    "country": "AU",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "hybrid",
+    "posted_at": "2026-12-18T01:20:26Z",
+    "apply_url": "https://jobs.lever.co/kasada/18c51e77-b6b0-4aa3-874a-cf84bb164449/apply"
   },
   {
     "company": "Fonterra",
@@ -539,6 +517,28 @@
     "apply_url": "https://careers.tyro.com/jobs/8899365-senior-software-engineer"
   },
   {
+    "company": "Assignar",
+    "title": "Forward Deployed Engineer (Brisbane)",
+    "location": "Brisbane, AU",
+    "country": "AU",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "remote",
+    "posted_at": "2026-12-16T22:31:39Z",
+    "apply_url": "https://assignar.breezy.hr/p/2d18cf6b86de-forward-deployed-engineer-brisbane"
+  },
+  {
+    "company": "Advanced Navigation",
+    "title": "Senior Embedded Software Engineer",
+    "location": "Balcatta, Australia",
+    "country": "AU",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-12-16T22:31:18Z",
+    "apply_url": "https://ats.rippling.com/advanced-navigation/jobs/08038d06-83f3-4b8f-997f-bc1a112e64e4"
+  },
+  {
     "company": "InfoTrack",
     "title": "Group FP&A Senior Analyst",
     "location": "Sydney, Australia",
@@ -660,6 +660,17 @@
     "apply_url": "https://boltonclarke.wd105.myworkdayjobs.com/Careers/job/Eastern-Suburbs-Melbourne-VIC/Service-Desk-Analyst_JR003985-1"
   },
   {
+    "company": "Watercare Services Limited",
+    "title": "Senior Test Automation Engineer",
+    "location": "Newmarket",
+    "country": "NZ",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-12-15T00:00:00Z",
+    "apply_url": "https://watercare.wd105.myworkdayjobs.com/WEC/job/Newmarket/Senior-Test-Automation-Engineer_JR100842"
+  },
+  {
     "company": "Atlassian",
     "title": "Senior Software Engineer",
     "location": "AU-Sydney | AU-Melbourne | AU-Brisbane",
@@ -715,6 +726,17 @@
     "apply_url": "https://rsmaus.wd105.myworkdayjobs.com/RSMCareers/job/Brisbane/Senior-Analyst---Corporate-Tax_JR101710"
   },
   {
+    "company": "Gallagher Group",
+    "title": "Maintenance Engineer - Pukekohe",
+    "location": "Pukekohe, New Zealand",
+    "country": "NZ",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-12-13T23:58:39Z",
+    "apply_url": "https://careers.gallagher.com/jobs/8878044-maintenance-engineer-pukekohe"
+  },
+  {
     "company": "Team Global Express",
     "title": "Business Analyst",
     "location": "Melbourne Airport Steele",
@@ -746,6 +768,17 @@
     "workplace_type": "hybrid",
     "posted_at": "2026-12-10T00:00:00Z",
     "apply_url": "https://kiongroup.wd3.myworkdayjobs.com/kion_scs/job/Belrose-NSW-Australia/Graduate-AGV-Software-Engineer_JR-0099412"
+  },
+  {
+    "company": "Honeywell",
+    "title": "Advanced Project Engineer",
+    "location": "Canterbury, New Zealand",
+    "country": "NZ",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-12-10T00:00:00Z",
+    "apply_url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/162501"
   },
   {
     "company": "TPG Telecom",
