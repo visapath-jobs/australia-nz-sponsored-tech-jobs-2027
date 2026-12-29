@@ -539,17 +539,6 @@
     "apply_url": "https://ats.rippling.com/advanced-navigation/jobs/08038d06-83f3-4b8f-997f-bc1a112e64e4"
   },
   {
-    "company": "InfoTrack",
-    "title": "Group FP&A Senior Analyst",
-    "location": "Sydney, Australia",
-    "country": "AU",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-12-16T10:40:09Z",
-    "apply_url": "https://ats.rippling.com/infotrack-careers/jobs/00668944-ba06-4652-a7b1-3f1246f3d385"
-  },
-  {
     "company": "Microsoft",
     "title": "Digital Cloud & AI Apps Solution Engineer",
     "location": "Sydney, NSW, AU; Melbourne, VIC, AU",
@@ -1395,6 +1384,17 @@
     "workplace_type": "remote",
     "posted_at": "2026-10-19T03:43:29Z",
     "apply_url": "https://jobs.crimsoneducation.org/jobs/8565771-full-stack-engineer-web-martech"
+  },
+  {
+    "company": "IFM Investors",
+    "title": "Business Manager, Operations, Data & Technology",
+    "location": "Melbourne, Australia",
+    "country": "AU",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "hybrid",
+    "posted_at": "2026-09-30T00:00:00Z",
+    "apply_url": "https://enlc.fa.ap1.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/2001"
   },
   {
     "company": "RightShip",
