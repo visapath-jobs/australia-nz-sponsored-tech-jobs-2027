@@ -319,17 +319,6 @@
     "apply_url": "https://careers.pageuppeople.com/449/caw/en/job/765367"
   },
   {
-    "company": "Airtasker",
-    "title": "Legal Counsel, Risk & Compliance",
-    "location": "Sydney (Hybrid)",
-    "country": "AU",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-12-21T01:22:56Z",
-    "apply_url": "https://jobs.ashbyhq.com/airtasker/35e134b4-98ff-47cd-a9be-aedfeb81bfac/application"
-  },
-  {
     "company": "AustralianSuper",
     "title": "Senior Manager, Global Risk Communications",
     "location": "Australia; Melbourne, Australia",
@@ -616,17 +605,6 @@
     "apply_url": "https://assignar.breezy.hr/p/2d18cf6b86de-forward-deployed-engineer-brisbane"
   },
   {
-    "company": "Advanced Navigation",
-    "title": "Senior Embedded Software Engineer",
-    "location": "Balcatta, Australia",
-    "country": "AU",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-12-16T22:31:18Z",
-    "apply_url": "https://ats.rippling.com/advanced-navigation/jobs/08038d06-83f3-4b8f-997f-bc1a112e64e4"
-  },
-  {
     "company": "InfoTrack",
     "title": "Group FP&A Senior Analyst",
     "location": "Sydney, Australia",
@@ -735,6 +713,17 @@
     "workplace_type": "onsite",
     "posted_at": "2026-12-15T00:00:00Z",
     "apply_url": "https://boltonclarke.wd105.myworkdayjobs.com/Careers/job/Eastern-Suburbs-Melbourne-VIC/Service-Desk-Analyst_JR003985-1"
+  },
+  {
+    "company": "Watercare",
+    "title": "Senior Test Automation Engineer",
+    "location": "Newmarket",
+    "country": "NZ",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-12-15T00:00:00Z",
+    "apply_url": "https://watercare.wd105.myworkdayjobs.com/WEC/job/Newmarket/Senior-Test-Automation-Engineer_JR100842"
   },
   {
     "company": "Bluecurrent",
@@ -999,17 +988,6 @@
     "workplace_type": "unknown",
     "posted_at": "2026-12-08T00:00:00Z",
     "apply_url": "https://hbf.wd105.myworkdayjobs.com/HBF_External/job/Perth/Actuarial-Analyst_JR100608-1"
-  },
-  {
-    "company": "Neara",
-    "title": "Senior Security Engineer (Software & Platform)",
-    "location": "Sydney; Australia Remote",
-    "country": "AU",
-    "salary": null,
-    "visa_status": "stated_yes",
-    "workplace_type": "hybrid",
-    "posted_at": "2026-12-07T05:11:05Z",
-    "apply_url": "https://jobs.ashbyhq.com/neara/2d6b5f05-ed72-4237-bbc6-8ae120de8b6b/application"
   },
   {
     "company": "Leidos",
@@ -1309,6 +1287,17 @@
     "apply_url": "https://jobs.ashbyhq.com/halter/85fe0183-1a60-455e-9e82-f459dd38f182/application"
   },
   {
+    "company": "Advanced Navigation",
+    "title": "Senior Embedded Software Engineer",
+    "location": "Sydney, Australia",
+    "country": "AU",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-11-13T03:09:35Z",
+    "apply_url": "https://ats.rippling.com/advanced-navigation/jobs/ebff6344-c34b-4111-83ae-a70dea59ebff"
+  },
+  {
     "company": "Turner & Townsend",
     "title": "Project Engineer/Senior Project Engineer ( MEP - Data Center Construction)",
     "location": "Melbourne, Australia & New Zealand, au",
@@ -1318,6 +1307,17 @@
     "workplace_type": "onsite",
     "posted_at": "2026-11-13T02:39:50Z",
     "apply_url": "https://jobs.smartrecruiters.com/TurnerTownsend/744000161420509-project-engineer-senior-project-engineer-mep-data-center-construction-?oga=true"
+  },
+  {
+    "company": "3P Learning",
+    "title": "Senior Business Analyst, Consumer (12 month FTC)",
+    "location": "Leichhardt, New South Wales, Australia",
+    "country": "AU",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-11-13T00:00:00Z",
+    "apply_url": "https://3p.bamboohr.com/careers/226"
   },
   {
     "company": "endeavour group",
