@@ -121,17 +121,6 @@
     "apply_url": "https://jobs.ashbyhq.com/airwallex/1e6358fd-ea77-4bce-a02c-a6f62b5ec1b6/application"
   },
   {
-    "company": "Advanced Navigation",
-    "title": "Senior Photonics Engineer",
-    "location": "Sydney, Australia",
-    "country": "AU",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-12-24T00:06:08Z",
-    "apply_url": "https://ats.rippling.com/advanced-navigation/jobs/113c65bc-7888-4ac0-8adf-4cfb8e939fff"
-  },
-  {
     "company": "AstraZeneca",
     "title": "Applied AI Data Scientist",
     "location": "Australia – New South Wales",
@@ -592,6 +581,17 @@
     "workplace_type": "unknown",
     "posted_at": "2026-12-16T23:24:55Z",
     "apply_url": "https://careers.tyro.com/jobs/8899365-senior-software-engineer"
+  },
+  {
+    "company": "Assignar",
+    "title": "Forward Deployed Engineer (Brisbane)",
+    "location": "Brisbane, AU",
+    "country": "AU",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "remote",
+    "posted_at": "2026-12-16T22:31:39Z",
+    "apply_url": "https://assignar.breezy.hr/p/2d18cf6b86de-forward-deployed-engineer-brisbane"
   },
   {
     "company": "Advanced Navigation",
